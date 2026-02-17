@@ -1,0 +1,7 @@
+{
+  "name": "Prey Lang Coffee Ecosystem",
+  "description": "A comprehensive coffee shop management system featuring a customer digital menu, staff POS dashboard, admin analytics, and inventory management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
